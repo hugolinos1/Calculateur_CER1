@@ -1,0 +1,6 @@
+{
+  "name": "Calculateur Temps et Prix CER",
+  "description": "Outil professionnel de calcul d'audit prévisionnel pour Bureau Veritas, incluant la gestion des effectifs, l'analyse des risques et l'export PDF/Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
